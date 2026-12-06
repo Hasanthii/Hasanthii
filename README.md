@@ -18,7 +18,7 @@ and I'm looking for internship opportunities in data engineering, analytics and 
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**NYC Taxi Data Warehouse**](link) | Star-schema warehouse and incremental ETL for 9.2M taxi trips, with a three-page Power BI dashboard | PySpark, SQL Server, T-SQL, Power BI, DAX |
+| [**NYC Taxi Data Warehouse**](https://github.com/Hasanthii/NYCTaxiDW) | Star-schema warehouse and incremental ETL for 9.2M taxi trips, with a three-page Power BI dashboard | PySpark, SQL Server, T-SQL, Power BI, DAX |
 | [**Olist E-Commerce DWBI**](link) | Sales and marketing data mart from ~1.5M rows, T-SQL ETL and a Power BI dashboard with revenue, late-delivery and review KPIs | SQL Server, T-SQL, Power BI, DAX |
 | [**DataCo Late-Delivery Prediction**](link) | Leakage-safe ML pipeline on 180K orders; tuned KNN reached ~85.6% accuracy and ROC-AUC ~0.92 | Python, scikit-learn |
 | [**Pink Petals**](link) | AI-powered skincare e-commerce platform with an XGBoost 7-day revenue forecast served through a Flask microservice | Python, XGBoost, CatBoost, Flask, Spring Boot |
